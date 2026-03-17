@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1FCB88F5AC473B5D07F7BB10 /* InstanceRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5697DCEA1E7FADB6D9849F6F /* InstanceRowView.swift */; };
+		1FD08FBBA3220F3C64D33A3D /* MessageBubbleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93158476BE002B5B3B7B294F /* MessageBubbleView.swift */; };
+		45470088CB05E022BAA2CF6A /* InstanceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA24EFC6A8A590809AF842F8 /* InstanceDetailView.swift */; };
+		8CEF037E6D1C01D7F5C89BB7 /* ClaudeNotebookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 552661040F55B1444B4532F7 /* ClaudeNotebookTests.swift */; };
+		990E56317B0357DF10940AFE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A955AD984DCB72B89E984A /* ContentView.swift */; };
+		B28A89981C28C86886C5AC20 /* ClaudeNotebookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299159CD0A7F88EB1D9339BE /* ClaudeNotebookApp.swift */; };
+		DB466E634966A36BE0CF1212 /* ClaudeNotebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = 94C9E6CE6BFC60E674BBB4A9 /* ClaudeNotebookCore */; };
+		DD60AF3C19CE1BA579E1C02E /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3658EF0A37FB7A031AEF7E44 /* ConnectionView.swift */; };
+		E16C586704F10AB279186190 /* NewInstanceSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 096C0F54E3E993E88EE62166 /* NewInstanceSheet.swift */; };
+		EF95B1D7AA62E9E1784E260A /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2579C46BF18114B17CA819E8 /* AppState.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9C94AD9DFBE1AEB063F75CF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4B9E40F1BF8B17A4130AE203 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C6E15CBB838C615B67293D3;
+			remoteInfo = ClaudeNotebook;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		096C0F54E3E993E88EE62166 /* NewInstanceSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewInstanceSheet.swift; sourceTree = "<group>"; };
+		2579C46BF18114B17CA819E8 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		299159CD0A7F88EB1D9339BE /* ClaudeNotebookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeNotebookApp.swift; sourceTree = "<group>"; };
+		3658EF0A37FB7A031AEF7E44 /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+		552661040F55B1444B4532F7 /* ClaudeNotebookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeNotebookTests.swift; sourceTree = "<group>"; };
+		5697DCEA1E7FADB6D9849F6F /* InstanceRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstanceRowView.swift; sourceTree = "<group>"; };
+		634BD8494AE8A94AC0233E18 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		93158476BE002B5B3B7B294F /* MessageBubbleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubbleView.swift; sourceTree = "<group>"; };
+		AA24EFC6A8A590809AF842F8 /* InstanceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstanceDetailView.swift; sourceTree = "<group>"; };
+		B287C5150FADB29043316047 /* ClaudeNotebookTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ClaudeNotebookTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1A955AD984DCB72B89E984A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D1877330D9A7AB6A4410742B /* ClaudeNotebook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClaudeNotebook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D54CF19ED84A69DD5BF57A7E /* ClaudeNotebookCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ClaudeNotebookCore; path = ../ClaudeNotebookCore; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		58AA077E8B99D1EBA03454A4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB466E634966A36BE0CF1212 /* ClaudeNotebookCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		38B6FD9663347A0F21C42326 /* Connection */ = {
+			isa = PBXGroup;
+			children = (
+				3658EF0A37FB7A031AEF7E44 /* ConnectionView.swift */,
+			);
+			path = Connection;
+			sourceTree = "<group>";
+		};
+		57C60F9CC7B0FAB414E33166 /* ClaudeNotebookTests */ = {
+			isa = PBXGroup;
+			children = (
+				552661040F55B1444B4532F7 /* ClaudeNotebookTests.swift */,
+			);
+			path = ClaudeNotebookTests;
+			sourceTree = "<group>";
+		};
+		686BED70F266E7570D351614 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C1A955AD984DCB72B89E984A /* ContentView.swift */,
+				38B6FD9663347A0F21C42326 /* Connection */,
+				EA13BF834D3A5D807942B2B0 /* Instance */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C9177BA3AF0E2AC3AEF72DDB = {
+			isa = PBXGroup;
+			children = (
+				D188BA21C26E7CEDE7491F43 /* ClaudeNotebook */,
+				57C60F9CC7B0FAB414E33166 /* ClaudeNotebookTests */,
+				FB538A0D0F56CC5457071084 /* Packages */,
+				FB6A9A3D34BF1D166EE3E72D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C9F7BCC6CF4C4F0AB736886B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2579C46BF18114B17CA819E8 /* AppState.swift */,
+				299159CD0A7F88EB1D9339BE /* ClaudeNotebookApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D188BA21C26E7CEDE7491F43 /* ClaudeNotebook */ = {
+			isa = PBXGroup;
+			children = (
+				634BD8494AE8A94AC0233E18 /* Info.plist */,
+				C9F7BCC6CF4C4F0AB736886B /* App */,
+				686BED70F266E7570D351614 /* Views */,
+			);
+			path = ClaudeNotebook;
+			sourceTree = "<group>";
+		};
+		EA13BF834D3A5D807942B2B0 /* Instance */ = {
+			isa = PBXGroup;
+			children = (
+				AA24EFC6A8A590809AF842F8 /* InstanceDetailView.swift */,
+				5697DCEA1E7FADB6D9849F6F /* InstanceRowView.swift */,
+				93158476BE002B5B3B7B294F /* MessageBubbleView.swift */,
+				096C0F54E3E993E88EE62166 /* NewInstanceSheet.swift */,
+			);
+			path = Instance;
+			sourceTree = "<group>";
+		};
+		FB538A0D0F56CC5457071084 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D54CF19ED84A69DD5BF57A7E /* ClaudeNotebookCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		FB6A9A3D34BF1D166EE3E72D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D1877330D9A7AB6A4410742B /* ClaudeNotebook.app */,
+				B287C5150FADB29043316047 /* ClaudeNotebookTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		86C2CBDADE0986D9EB0D226F /* ClaudeNotebookTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EF9661EEABA98EC2B45551FD /* Build configuration list for PBXNativeTarget "ClaudeNotebookTests" */;
+			buildPhases = (
+				556C6818C2E4F1558BCD411C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0B0A29AB12E59C9A28B63687 /* PBXTargetDependency */,
+			);
+			name = ClaudeNotebookTests;
+			packageProductDependencies = (
+			);
+			productName = ClaudeNotebookTests;
+			productReference = B287C5150FADB29043316047 /* ClaudeNotebookTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9C6E15CBB838C615B67293D3 /* ClaudeNotebook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C77E06D00A5EE3BD6516FED /* Build configuration list for PBXNativeTarget "ClaudeNotebook" */;
+			buildPhases = (
+				9FB3D89050DC02E33312846F /* Sources */,
+				58AA077E8B99D1EBA03454A4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClaudeNotebook;
+			packageProductDependencies = (
+				94C9E6CE6BFC60E674BBB4A9 /* ClaudeNotebookCore */,
+			);
+			productName = ClaudeNotebook;
+			productReference = D1877330D9A7AB6A4410742B /* ClaudeNotebook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4B9E40F1BF8B17A4130AE203 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = CCAF9CF116649FF4769D29F7 /* Build configuration list for PBXProject "ClaudeNotebook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C9177BA3AF0E2AC3AEF72DDB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EB25556C85EDD8548977E8B6 /* XCLocalSwiftPackageReference "../ClaudeNotebookCore" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C6E15CBB838C615B67293D3 /* ClaudeNotebook */,
+				86C2CBDADE0986D9EB0D226F /* ClaudeNotebookTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		556C6818C2E4F1558BCD411C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8CEF037E6D1C01D7F5C89BB7 /* ClaudeNotebookTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9FB3D89050DC02E33312846F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF95B1D7AA62E9E1784E260A /* AppState.swift in Sources */,
+				B28A89981C28C86886C5AC20 /* ClaudeNotebookApp.swift in Sources */,
+				DD60AF3C19CE1BA579E1C02E /* ConnectionView.swift in Sources */,
+				990E56317B0357DF10940AFE /* ContentView.swift in Sources */,
+				45470088CB05E022BAA2CF6A /* InstanceDetailView.swift in Sources */,
+				1FCB88F5AC473B5D07F7BB10 /* InstanceRowView.swift in Sources */,
+				1FD08FBBA3220F3C64D33A3D /* MessageBubbleView.swift in Sources */,
+				E16C586704F10AB279186190 /* NewInstanceSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0B0A29AB12E59C9A28B63687 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C6E15CBB838C615B67293D3 /* ClaudeNotebook */;
+			targetProxy = 9C94AD9DFBE1AEB063F75CF0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		207E628B0AA2CFC427E0E564 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D69GBRQGWC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeNotebook/Info.plist;
+				INFOPLIST_KEY_NSBonjourServices_0 = "_claude-notebook._tcp";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Claude Notebook needs to find your Mac server on the local network.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.claudenotebook.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		2CBE63D90775A6B2582FE805 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.claudenotebook.ClaudeNotebookTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClaudeNotebook.app/ClaudeNotebook";
+			};
+			name = Release;
+		};
+		33CA2CEED4EA15EBCF4FBE32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3DEE1C964AE5E5F91D011314 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C7163ACC82B3A7589A0D9725 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D69GBRQGWC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeNotebook/Info.plist;
+				INFOPLIST_KEY_NSBonjourServices_0 = "_claude-notebook._tcp";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Claude Notebook needs to find your Mac server on the local network.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.claudenotebook.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		F49AC8DF64DBCD5A8DF79E07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.claudenotebook.ClaudeNotebookTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClaudeNotebook.app/ClaudeNotebook";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6C77E06D00A5EE3BD6516FED /* Build configuration list for PBXNativeTarget "ClaudeNotebook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				207E628B0AA2CFC427E0E564 /* Debug */,
+				C7163ACC82B3A7589A0D9725 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CCAF9CF116649FF4769D29F7 /* Build configuration list for PBXProject "ClaudeNotebook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33CA2CEED4EA15EBCF4FBE32 /* Debug */,
+				3DEE1C964AE5E5F91D011314 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EF9661EEABA98EC2B45551FD /* Build configuration list for PBXNativeTarget "ClaudeNotebookTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F49AC8DF64DBCD5A8DF79E07 /* Debug */,
+				2CBE63D90775A6B2582FE805 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		EB25556C85EDD8548977E8B6 /* XCLocalSwiftPackageReference "../ClaudeNotebookCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../ClaudeNotebookCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		94C9E6CE6BFC60E674BBB4A9 /* ClaudeNotebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClaudeNotebookCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4B9E40F1BF8B17A4130AE203 /* Project object */;
+}

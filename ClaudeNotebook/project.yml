@@ -1,0 +1,44 @@
+name: ClaudeNotebook
+options:
+  bundleIdPrefix: com.claudenotebook
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+
+packages:
+  ClaudeNotebookCore:
+    path: ../ClaudeNotebookCore
+
+targets:
+  ClaudeNotebook:
+    type: application
+    platform: iOS
+    sources:
+      - path: ClaudeNotebook
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_FILE: ClaudeNotebook/Info.plist
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait"
+        INFOPLIST_KEY_UIRequiresFullScreen: false
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Claude Notebook needs to find your Mac server on the local network."
+        INFOPLIST_KEY_NSBonjourServices_0: "_claude-notebook._tcp"
+        TARGETED_DEVICE_FAMILY: "2"
+        SWIFT_STRICT_CONCURRENCY: complete
+        PRODUCT_BUNDLE_IDENTIFIER: com.claudenotebook.app
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: 1
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - package: ClaudeNotebookCore
+
+  ClaudeNotebookTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ClaudeNotebookTests
+    dependencies:
+      - target: ClaudeNotebook
